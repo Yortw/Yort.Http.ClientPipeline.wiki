@@ -7,43 +7,43 @@ The Yort.Http.ClientPipeline library is a set of message handlers and filters fo
 * [OAuth 2](OAuth2Handler.md)
 
 ## Caching & Efficiency
-* [Compressed Requests](CompressedRequestsHandler.md)
-* [Throttled Concurrent Requests](ThrottlingHandler.md)
+* [Compressed Requests](CompressedRequestsHandler)
+* [Throttled Concurrent Requests](ThrottlingHandler)
 
 ## Response Code Handling
-* [Insecure Redirection Handler](RedirectHandler.md)
-* [Service Unavailable Retry Handler](ServiceUnavailableRetryHandler.md)
-* [Too Many Requests  Retry Handler](TooManyRequests.md)
+* [Insecure Redirection Handler](RedirectHandler)
+* [Service Unavailable Retry Handler](ServiceUnavailableRetryHandler)
+* [Too Many Requests  Retry Handler](TooManyRequests)
 
 ## Other
-* [Dynamic Request Headers](DynamicRequestHeadersHandler.md)
-* [Mock Handler](MockHandler.md)
+* [Dynamic Request Headers](DynamicRequestHeadersHandler)
+* [Mock Handler](MockHandler)
 
 # Content & Media Types
-* [Media Type Constants](MediaTypes.md)
+* [Media Type Constants](MediaTypes)
 
 # Infrastructure
 ## Conditionals
-* [And Request Condition](AndRequestCondition.md)
-* [Authority Request Conditional](AuthorityRequestCondition.md)
-* [IRequestCondition](IRequestCondition.md)
-* [Or Request Condition](OrRequestCondition.md)
-* [Request Content Media Type Condition](RequestContentMediaTypeCondition.md)
+* [And Request Condition](AndRequestCondition)
+* [Authority Request Conditional](AuthorityRequestCondition)
+* [IRequestCondition](IRequestCondition)
+* [Or Request Condition](OrRequestCondition)
+* [Request Content Media Type Condition](RequestContentMediaTypeCondition)
 
 ## Credentials & Providers
-* [ICredentialProvider](ICredentialProvider.md)
-* [ICredentials](ICredentials.md)
-* [Simple Credential Provider](SimpleCredentialProvider.md)
-* [Simple Credentials](SimpleCredentials.md)
+* [ICredentialProvider](ICredentialProvider)
+* [ICredentials](ICredentials)
+* [Simple Credential Provider](SimpleCredentialProvider)
+* [Simple Credentials](SimpleCredentials)
 
 ## General Infrastructure
-* [IRedirect Cache](IRedirectCache.md)
-* [Redirect Cache](RedirectCache.md)
+* [IRedirect Cache](IRedirectCache)
+* [Redirect Cache](RedirectCache)
 
 # Extension Methods
-* [HttpClient Extensions](HttpClientExtensions.md)
-* [HttpHeader Extensions](HttpHeaderExtensions.md)
-* [HttpStatusCode Extensions](HttpStatusCodeExtensions.md)
+* [HttpClient Extensions](HttpClientExtensions)
+* [HttpHeader Extensions](HttpHeaderExtensions)
+* [HttpStatusCode Extensions](HttpStatusCodeExtensions)
 
 
 
