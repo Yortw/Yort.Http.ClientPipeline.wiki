@@ -33,7 +33,7 @@ The Yort.Http.ClientPipeline library is a set of message handlers and filters fo
 ## Credentials & Providers
 * [ICredentialProvider](ICredentialProvider.md)
 * [ICredentials](ICredentials.md)
-* [Simple CredentialProvider](SimpleCredentialProvider.md)
+* [Simple Credential Provider](SimpleCredentialProvider.md)
 * [Simple Credentials](SimpleCredentials.md)
 
 ## General Infrastructure
