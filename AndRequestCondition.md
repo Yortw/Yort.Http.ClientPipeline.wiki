@@ -1,13 +1,13 @@
 # And Request Condition
 
 ## Summary
-The AndRequestCondition object is used to combine multiple existing [IRequestCondition](IRequestCondition.md) 
+The AndRequestCondition object is used to combine multiple existing [IRequestCondition](IRequestCondition) 
 implementations together, where only requests matching ALL of the provided conditions are processed.
 
 ## Samples
-This sample uses the AndRequestCondition to combine the [AuthorityRequestCondition](AuthorityRequestCondition.md)  
-and [RequestContentMediaTypeCondition](RequestContentMediaTypeCondition.md). The 'and condition' is then used with the 
-[Compressed Requests Handler](CompressedRequestsHandler.md) so only requests to www.mydomain.com with a 
+This sample uses the AndRequestCondition to combine the [AuthorityRequestCondition](AuthorityRequestCondition)  
+and [RequestContentMediaTypeCondition](RequestContentMediaTypeCondition). The 'and condition' is then used with the 
+[Compressed Requests Handler](CompressedRequestsHandler) so only requests to www.mydomain.com with a 
 plain text content are compressed. Requests to any other *authority* and/or with any other media type are **not** 
 compressed.
 

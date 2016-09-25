@@ -3,9 +3,9 @@
 ## Summary
 The IRedirectCache interface is used for components that cache a source URI to a final URI, regardless 
 of how many redirects would normally occur if the source URI were requested. It is primarily used by the 
-[RedirectHandler](RedirectHandler.md). 
+[RedirectHandler](RedirectHandler). 
 
-A simple, in-memory, non-persistent implementation is provided by [RedirectCache](RedirectCache.md).
+A simple, in-memory, non-persistent implementation is provided by [RedirectCache](RedirectCache).
 
 **Implementations of this interface should be thread-safe**.
 

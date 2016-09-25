@@ -1,11 +1,11 @@
 # AuthorityRequestCondition
 
 ## Summary
-The AuthorityRequestCondition is an implementation of the [IRequestCondition](IRequestCondition.md) interface. 
+The AuthorityRequestCondition is an implementation of the [IRequestCondition](IRequestCondition) interface. 
 It allows processing only requests where the *authority* part of the request URI matches a specific value. 
 
 ## Samples
-This sample uses the AuthorityRequestCondition with the [Compressed Requests Handler](CompressedRequestsHandler.md) 
+This sample uses the AuthorityRequestCondition with the [Compressed Requests Handler](CompressedRequestsHandler) 
 so only requests to www.mydomain.com are compressed. Requests to any other *authority* are **not** compressed.
 
 ```C#

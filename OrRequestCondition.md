@@ -1,13 +1,13 @@
 # Or Request Condition
 
 ## Summary
-The OrRequestCondition object is used to combine multiple existing [IRequestCondition](IRequestCondition.md) 
+The OrRequestCondition object is used to combine multiple existing [IRequestCondition](IRequestCondition) 
 implementations together, where requests matching ANY of the provided conditions are processed.
 
 ## Samples
-This sample uses the OrRequestCondition to combine the [AuthorityRequestCondition](AuthorityRequestCondition.md)  
-and [RequestContentMediaTypeCondition](RequestContentMediaTypeCondition.md). The 'or condition' is then used with the 
-[Compressed Requests Handler](CompressedRequestsHandler.md) so requests to www.mydomain.com OR with a 
+This sample uses the OrRequestCondition to combine the [AuthorityRequestCondition](AuthorityRequestCondition)  
+and [RequestContentMediaTypeCondition](RequestContentMediaTypeCondition). The 'or condition' is then used with the 
+[Compressed Requests Handler](CompressedRequestsHandler) so requests to www.mydomain.com OR with a 
 plain text content are compressed. 
 
 ```C#

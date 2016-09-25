@@ -6,9 +6,9 @@ handlers/filters to determine whether a particular request will be handled, by i
 request and returning a boolean indicating what to do.
 
 Custom request conditions can be built using this interface. However a number of conditional objects already 
-exist, such as the [AuthorityRequestCondition](AuthorityRequestCondition.md). For combining existing 
-conditional objects together easily you can use the [AndRequestCondition](AndRequestCondition.md) and 
-[OrRequestCondition](OrRequestCondition.md).
+exist, such as the [AuthorityRequestCondition](AuthorityRequestCondition). For combining existing 
+conditional objects together easily you can use the [AndRequestCondition](AndRequestCondition) and 
+[OrRequestCondition](OrRequestCondition).
 
 ## Methods
 

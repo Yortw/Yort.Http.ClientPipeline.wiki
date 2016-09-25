@@ -27,8 +27,8 @@ a request for a *PUT*/*POST*/*DELETE* etc. when the scheme has changed represent
 a *GET* and should be explicitly handled by the caller. For this reason the system returns the response 
 containing the redirect, instead of throwing an error.
 
-The handler can also be constructed with a custom [IRedirectCache](IRedirectCache.md) instance. If not provided 
-then a new instance of [RedirectCache](RedirectCache.md) is used. Custom instances can be used to share caches 
+The handler can also be constructed with a custom [IRedirectCache](IRedirectCache) instance. If not provided 
+then a new instance of [RedirectCache](RedirectCache) is used. Custom instances can be used to share caches 
 among different HttpClient instances, or to provide persistence between application sessions. 
 
 Both temporary and permanent redirects are followed, but only permanent redirects are added to the cache. 

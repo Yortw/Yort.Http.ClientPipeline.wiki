@@ -1,12 +1,12 @@
 # Request Content Media Type Condition
 
 ## Summary
-The RequestContentMediaTypeCondition is an implementation of the [IRequestCondition](IRequestCondition.md) interface. 
+The RequestContentMediaTypeCondition is an implementation of the [IRequestCondition](IRequestCondition) interface. 
 It allows processing only requests where the MediaType property of the ContentType content header is one of a 
 specific set of values.
 
 ## Samples
-This sample uses the RequestContentMediaTypeCondition with the [Compressed Requests Handler](CompressedRequestsHandler.md) 
+This sample uses the RequestContentMediaTypeCondition with the [Compressed Requests Handler](CompressedRequestsHandler) 
 so only requests with a content media type of text/plain or application/xml are compressed.
 
 ```C#
