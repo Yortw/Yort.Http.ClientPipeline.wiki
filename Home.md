@@ -4,7 +4,7 @@ The Yort.Http.ClientPipeline library is a set of message handlers and filters fo
 
 # Handlers & Filters 
 ## Authorisation
-* [OAuth 2](OAuth2Handler.md)
+* [OAuth 2](OAuth2Handler)
 
 ## Caching & Efficiency
 * [Compressed Requests](CompressedRequestsHandler.md)
