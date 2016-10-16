@@ -1,0 +1,2 @@
+* [[IsRedirect]]
+* [[IsPermanentRedirect]]
