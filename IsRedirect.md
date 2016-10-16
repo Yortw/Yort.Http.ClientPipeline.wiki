@@ -1,1 +1,2 @@
+# Summary
 Returns true if the status code is System.Net.HttpStatusCode.MovedPermanently, HttpStatusCode.Redirect, System.Net.HttpStatusCode.Moved, System.Net.HttpStatusCode.RedirectKeepVerb or System.Net.HttpStatusCode.TemporaryRedirect.
