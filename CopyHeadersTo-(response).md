@@ -1,0 +1,2 @@
+# Summary
+Copies all headers from one System.Net.Http.Headers.HttpResponseHeaders instance to another. Any if a header exists in both the source and destination, the destination value(s) are replaced with the source value(s).
