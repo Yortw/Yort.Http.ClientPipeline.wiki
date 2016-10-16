@@ -1,0 +1,4 @@
+* [[PatchAsync]]
+* [[HeadAsync]]
+* [[OptionsAsync]]
+
