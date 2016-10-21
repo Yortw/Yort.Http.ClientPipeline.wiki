@@ -86,7 +86,43 @@ This is the normal authorisation flow used with OAuth 2.0 when a user is present
 To use the client authorization flow, configure your client like this;
 NB: You'd probably want to use WebAuthenticationBroken (if it's available on your platform) to prompt the user to authorise the token request. Otherwise, you'd like use a TaskCompletionSource<T> with your own dialog.
 ```c#
+var credentials = new SimpleCredentials()
+{
+  Identifier = "your login",
+  Secret = "your password"
+};
 
+// Setup the oauth2 configuration
+settings = new OAuth2.OAuth2Settings()
+{
+  AccessTokenUrl = new Uri("http://www.someserver.com/Token"),
+  AuthorizeUrl = new Uri("http://www.someserver/com/authorize),
+  RedirectUrl = new Uri("http://testsite.com/AuthComplete"),
+  ClientCredentialProvider = new SimpleCredentialProvider(credentials),
+  Scope = "your_requested_scope",
+  GrantType = OAuth2.OAuth2GrantTypes.AuthorizationCode,
+  RequestSigningMethod = OAuth2HttpRequestSigningMethod.UrlQuery,
+  // This is the bit that does the 'broken' request for a token
+  RequestAuthentication = (authorisationUri) =>
+  {
+     //TODO: Write your own code here to direct the user to the authorisationUri
+     //and have them login in. You need to have them enter the auth code returned, or 
+     //obtain it when the user agent redirects to the RedirectUrl. Once you have the 
+     //auth code, return an AuthorisationCodeResponse instance with the details.
+     //This method is async, so if your code isn't task based, use a
+     //TaskCompletionSource<AuthorisationCodeResponse> to create a task to return,
+     //and manage the task status/lifetime.
+  }
+};
+
+// Create a request signer using the config
+var signer = new OAuth2RequestSigningHandler(settings);
+// Create a client using the request signer
+var client = new System.Net.Http.HttpClient(signer);
+
+// Now requests made with 'client' will be authorised for you.
+var result = await client.GetAsync("http://testsite.com/TestEndpoint");
+result.EnsureSuccessStatusCode();
 ```
 
 # Broken Authorization Code Flow
