@@ -14,11 +14,40 @@ Most of the work involved in using this library for OAuth 2.0 is in configuring 
 If you've already obtain a token and/or you want to handle the actual authorisation flow yourself, you can. Assuming you've done the work to obtain a token already, configure your client like this;
 
 ```c#
+var credentials = new SimpleCredentials()
+{
+  Identifier = "your login",
+  Secret = "your password"
+};
+
+// Setup the oauth2 configuration
+settings = new OAuth2.OAuth2Settings()
+{
+  // See the existing access token here
+  AccessToken = new OAuth2.OAuth2Token() { AccessToken = "123", ExpiresIn = 3600, RefreshToken = "456", TokenType = "Bearer", Created = DateTime.Now },
+  // Provide these details so the token can be refrehsed or replaced if it expires
+  AccessTokenUrl = new Uri("http://www.someserver.com/Token"),
+  AuthorizeUrl = new Uri("http://www.someserver/com/authorize),
+  RedirectUrl = new Uri("http://testsite.com/AuthComplete"),
+  ClientCredentialProvider = new SimpleCredentialProvider(credentials),
+  Scope = "your_requested_scope",
+  GrantType = OAuth2.OAuth2GrantTypes.AuthorizationCode
+};
+
+// Create a request signer using the config
+var signer = new OAuth2RequestSigningHandler(settings);
+// Create a client using the request signer
+var client = new System.Net.Http.HttpClient(signer);
+
+// Now requests made with 'client' will be authorised for you.
+var result = await client.GetAsync("http://testsite.com/TestEndpoint");
+result.EnsureSuccessStatusCode();
+
 
 ```
 
 # Client Credentials Flow
-This is the primary auth flow supported by this library. It is mainly suited for system to system communications where there is no user present. The client presents credentials to the server and receives a token, the token is then used to authorise requests. The token may expire, and a refresh token (if provided by the server) can be used to renew the token.
+This is mainly suited for system to system communications where there is no user present, or where the client needs to access information that is not specific to a particular user. The client presents credentials to the server and receives a token, the token is then used to authorise requests. The token may expire, and a refresh token (if provided by the server) can be used to renew the token.
 The client credentials grant is also the simplest to implement.
 
 To use the client credentials flow, configure your client like this;
