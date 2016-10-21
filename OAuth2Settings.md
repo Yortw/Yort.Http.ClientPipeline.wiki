@@ -15,8 +15,8 @@ The end point accessed to retrieve or refresh an access token.
 ## Uri RedirectUrl
 The redirect url to be provided to the service during authentication flows.
 
-## ICredentialProvider ClientCredentialProvider
-A reference to an [[CredentialProvider]] implementation that is used to retreive the *client* id and secret when neccesary.
+## [[ICredentialProvider]] ClientCredentialProvider
+A reference to an [[ICredentialProvider]] implementation that is used to retreive the *client* id and secret when neccesary.
 
 ## string GrantType
 The type of grant being requested. The default value is [[OAuth2GrantTypes]].AuthorizationCode.
